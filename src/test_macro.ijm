@@ -1,0 +1,1 @@
+print("ChatGPT is a little bitch.");

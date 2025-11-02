@@ -1,0 +1,12 @@
+﻿# Python
+__pychache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.vscode/*
+data_raw/
+data_out/
+.DS_Store
+Thumbs.db
